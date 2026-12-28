@@ -1,0 +1,511 @@
+{
+  "schemaVersion": "1.0",
+  "faction": "Corsairs",
+  "source": "Corsairs Opus 9.2.2",
+  "system": "Heralds of Ruin 8th Edition",
+  "listConstruction": {
+    "teamLeader": {
+      "min": 1,
+      "max": 1
+    },
+    "core": {
+      "min": 1,
+      "max": 20
+    },
+    "special": {
+      "min": 0,
+      "max": 5
+    },
+    "pointsLimit": "user-selected"
+  },
+  "coteries": [
+    {
+      "name": "Sky Raiders",
+      "trait": "Orgy of Violence"
+    },
+    {
+      "name": "Void Dragons",
+      "trait": "Infamous Legacy"
+    },
+    {
+      "name": "Black Suns",
+      "trait": "Guile and Artifice"
+    },
+    {
+      "name": "Sky Serpents",
+      "trait": "The Serpent's Fangs"
+    },
+    {
+      "name": "Eldritch Raiders",
+      "trait": "Spear of Twilight"
+    },
+    {
+      "name": "Sunblitz Brotherhood",
+      "trait": "Burned Earth"
+    },
+    {
+      "name": "Alai Mercenary Corps",
+      "trait": "Battle-Proven"
+    },
+    {
+      "name": "Aeldari Outcasts",
+      "trait": "Against All Odds"
+    }
+  ],
+  "philosophies": [
+    {
+      "name": "Head Takers",
+      "description": "Gain 1 TP for removing the enemy Team Leader; gain 3 TP instead if it is the first enemy casualty."
+    },
+    {
+      "name": "Sky Burners",
+      "description": "Gain 1 TP at the end of each Movement phase in which more than half of your models Advanced."
+    },
+    {
+      "name": "Night Hunters",
+      "description": "Declare before battle that you will not make ranged attacks before an enemy model is removed; gain 3 TP."
+    },
+    {
+      "name": "Vault Breachers",
+      "description": "At end of each turn, roll a die; gain 1 TP if it exceeds the best Save among enemy casualties that turn. Gain 1 TP for each enemy VEHICLE destroyed."
+    },
+    {
+      "name": "Hate Bringers",
+      "description": "Declare a non-faction, non-INFANTRY keyword before battle; gain 2 TP the first time a model with it is removed in the Fight phase."
+    }
+  ],
+  "units": [
+    {
+      "name": "Baron",
+      "category": "Leader",
+      "points": 25,
+      "stats": {
+        "M": "8″",
+        "WS": "2+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "3",
+        "A": "3",
+        "Ld": "8",
+        "Sv": "3+"
+      },
+      "defaultEquipment": "Pulse Blaster; Brace of Pistols; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon",
+        "Tyrant",
+        "Force of Will"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Baron with Skyreaver Jet Pack",
+      "category": "Leader",
+      "points": 31,
+      "stats": {
+        "M": "16″",
+        "WS": "2+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "3",
+        "A": "3",
+        "Ld": "8",
+        "Sv": "3+"
+      },
+      "defaultEquipment": "Pulse Blaster; Brace of Pistols; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon",
+        "Tyrant",
+        "Force of Will"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Baron on Cloud Dancer Jetbike",
+      "category": "Leader",
+      "points": 40,
+      "stats": {
+        "M": "18″",
+        "WS": "2+",
+        "BS": "3+",
+        "S": "3",
+        "T": "4",
+        "W": "4",
+        "A": "3",
+        "Ld": "8",
+        "Sv": "3+"
+      },
+      "defaultEquipment": "Twin Shuriken Catapult; Brace of Pistols",
+      "abilities": [
+        "Reckless Abandon",
+        "Tyrant",
+        "Force of Will"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Void Dreamer",
+      "category": "Leader",
+      "points": 30,
+      "stats": {
+        "M": "8″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "3",
+        "A": "2",
+        "Ld": "7",
+        "Sv": "5+"
+      },
+      "defaultEquipment": "Witch Staff; Brace of Pistols; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon",
+        "Wild Psyker",
+        "The Eye of She Who Thirsts",
+        "Shimmershield"
+      ],
+      "psyker": true
+    },
+    {
+      "name": "Void Dreamer with Skyreaver Jet Pack",
+      "category": "Leader",
+      "points": 36,
+      "stats": {
+        "M": "16″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "3",
+        "A": "2",
+        "Ld": "7",
+        "Sv": "5+"
+      },
+      "defaultEquipment": "Witch Staff; Brace of Pistols; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon",
+        "Wild Psyker",
+        "The Eye of She Who Thirsts",
+        "Shimmershield"
+      ],
+      "psyker": true
+    },
+    {
+      "name": "Void Dreamer on Cloud Dancer Jetbike",
+      "category": "Leader",
+      "points": 45,
+      "stats": {
+        "M": "18″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "4",
+        "W": "4",
+        "A": "2",
+        "Ld": "7",
+        "Sv": "4+"
+      },
+      "defaultEquipment": "Witch Staff; Twin Shuriken Catapult; Brace of Pistols",
+      "abilities": [
+        "Reckless Abandon",
+        "Wild Psyker",
+        "The Eye of She Who Thirsts",
+        "Shimmershield"
+      ],
+      "psyker": true
+    },
+    {
+      "name": "Reaver",
+      "category": "Core",
+      "points": 7,
+      "stats": {
+        "M": "8″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "A": "1",
+        "Ld": "6",
+        "Sv": "5+"
+      },
+      "defaultEquipment": "Pulse Blaster; Brace of Pistols; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Reaver Felarch",
+      "category": "Core",
+      "points": 12,
+      "stats": {
+        "M": "8″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "A": "2",
+        "Ld": "7",
+        "Sv": "5+"
+      },
+      "defaultEquipment": "Pulse Blaster; Brace of Pistols; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Ghostwalker",
+      "category": "Core",
+      "points": 10,
+      "stats": {
+        "M": "8″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "A": "1",
+        "Ld": "6",
+        "Sv": "5+"
+      },
+      "defaultEquipment": "Pulse Blaster; Brace of Pistols; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon",
+        "Glimmervoid Cloaks",
+        "Invisible Stalkers"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Ghostwalker Felarch",
+      "category": "Core",
+      "points": 15,
+      "stats": {
+        "M": "8″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "A": "2",
+        "Ld": "7",
+        "Sv": "5+"
+      },
+      "defaultEquipment": "Pulse Blaster; Brace of Pistols; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon",
+        "Glimmervoid Cloaks",
+        "Invisible Stalkers"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Skyreaver",
+      "category": "Core",
+      "points": 10,
+      "stats": {
+        "M": "16″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "A": "1",
+        "Ld": "6",
+        "Sv": "5+"
+      },
+      "defaultEquipment": "Pulse Blaster; Brace of Pistols; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Skyreaver Felarch",
+      "category": "Core",
+      "points": 15,
+      "stats": {
+        "M": "16″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "A": "2",
+        "Ld": "7",
+        "Sv": "5+"
+      },
+      "defaultEquipment": "Pulse Blaster; Brace of Pistols; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Cloud Dancer",
+      "category": "Core",
+      "points": 20,
+      "stats": {
+        "M": "18″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "4",
+        "W": "2",
+        "A": "1",
+        "Ld": "6",
+        "Sv": "4+"
+      },
+      "defaultEquipment": "Twin Shuriken Catapult; Brace of Pistols",
+      "abilities": [
+        "Reckless Abandon"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Cloud Dancer Felarch",
+      "category": "Core",
+      "points": 25,
+      "stats": {
+        "M": "18″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "4",
+        "W": "2",
+        "A": "2",
+        "Ld": "7",
+        "Sv": "4+"
+      },
+      "defaultEquipment": "Twin Shuriken Catapult; Brace of Pistols",
+      "abilities": [
+        "Reckless Abandon"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Balestrike",
+      "category": "Core",
+      "points": 9,
+      "stats": {
+        "M": "8″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "A": "1",
+        "Ld": "6",
+        "Sv": "4+"
+      },
+      "defaultEquipment": "Pulse Blaster; Melta Bomb; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Balestrike Felarch",
+      "category": "Core",
+      "points": 14,
+      "stats": {
+        "M": "8″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "A": "2",
+        "Ld": "7",
+        "Sv": "4+"
+      },
+      "defaultEquipment": "Pulse Blaster; Melta Bomb; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Malevolent",
+      "category": "Special",
+      "points": 15,
+      "stats": {
+        "M": "8″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "4",
+        "T": "3",
+        "W": "2",
+        "A": "3",
+        "Ld": "7",
+        "Sv": "5+"
+      },
+      "defaultEquipment": "Brace of Pistols; Spar-Glaive; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon",
+        "No Sensation",
+        "Suicidal Fury",
+        "Curse of the Void"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Voidstorm Felarch",
+      "category": "Special",
+      "points": 15,
+      "stats": {
+        "M": "8″",
+        "WS": "2+",
+        "BS": "3+",
+        "S": "3",
+        "T": "3",
+        "W": "1",
+        "A": "2",
+        "Ld": "8",
+        "Sv": "3+"
+      },
+      "defaultEquipment": "Pulse Blaster; Brace of Pistols; Sunburst Grenade",
+      "abilities": [
+        "Reckless Abandon"
+      ],
+      "psyker": false
+    },
+    {
+      "name": "Wasp Assault Walker",
+      "category": "Special",
+      "points": 55,
+      "stats": {
+        "M": "10″",
+        "WS": "3+",
+        "BS": "3+",
+        "S": "5",
+        "T": "6",
+        "W": "7",
+        "A": "2",
+        "Ld": "8",
+        "Sv": "4+"
+      },
+      "defaultEquipment": "Two Shuriken Cannons",
+      "abilities": [
+        "Reckless Abandon",
+        "Power Field",
+        "Explodes"
+      ],
+      "psyker": false
+    }
+  ],
+  "scope": {
+    "wargearSelection": false,
+    "wargearCosts": false,
+    "notes": [
+      "Only default equipment is represented.",
+      "The opus defers some abilities and wargear to Imperial Armour Index: Xenos.",
+      "Unit caps: max 10 Skyreavers+Felarchs; max 3 Cloud Dancers+Felarchs; max 5 Balestrikes+Felarchs; max 1 Wasp, which consumes two Special slots."
+    ]
+  }
+}
