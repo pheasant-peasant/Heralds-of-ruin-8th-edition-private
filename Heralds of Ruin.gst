@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="7b5c3a10-8f21-4c63-9a11-8c4d2f701001" name="Heralds of Ruin 8th Edition" revision="1" battleScribeVersion="2.03" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem id="7b5c3a10-8f21-4c63-9a11-8c4d2f701001" name="Heralds of Ruin 8th Edition" revision="2" battleScribeVersion="2.03" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
 <publications/><costTypes><costType id="7b5c3a10-8f21-4c63-9a11-8c4d2f701017" name="pts" defaultCostLimit="true"/></costTypes>
 <profileTypes><profileType id="7b5c3a10-8f21-4c63-9a11-8c4d2f701007" name="Unit">
 <characteristicTypes><characteristicType id="7b5c3a10-8f21-4c63-9a11-8c4d2f701008" name="M"/><characteristicType id="7b5c3a10-8f21-4c63-9a11-8c4d2f701009" name="WS"/><characteristicType id="7b5c3a10-8f21-4c63-9a11-8c4d2f701010" name="BS"/><characteristicType id="7b5c3a10-8f21-4c63-9a11-8c4d2f701011" name="S"/><characteristicType id="7b5c3a10-8f21-4c63-9a11-8c4d2f701012" name="T"/><characteristicType id="7b5c3a10-8f21-4c63-9a11-8c4d2f701013" name="W"/><characteristicType id="7b5c3a10-8f21-4c63-9a11-8c4d2f701014" name="A"/><characteristicType id="7b5c3a10-8f21-4c63-9a11-8c4d2f701015" name="Ld"/><characteristicType id="7b5c3a10-8f21-4c63-9a11-8c4d2f701016" name="Sv"/></characteristicTypes></profileType></profileTypes>
